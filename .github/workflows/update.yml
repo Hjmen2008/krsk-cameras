@@ -1,0 +1,40 @@
+name: Обновление плейлиста
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # каждые 6 часов по UTC (в Красноярске 13:00, 19:00, 01:00, 07:00)
+  workflow_dispatch:          # кнопка "Run workflow" для ручного прогона
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist-update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Забрать репозиторий
+        uses: actions/checkout@v4
+
+      - name: Питон 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Сборка плейлиста
+        run: python full_gen2_v17.py
+
+      - name: Закоммитить, если что-то изменилось
+        run: |
+          git config user.name "playlist-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Изменений нет - коммит не нужен"
+          else
+            git commit -m "авто-обновление $(date -u +'%d.%m.%Y %H:%M') UTC"
+            git push
+          fi
