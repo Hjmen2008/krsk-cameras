@@ -1,0 +1,819 @@
+#EXTM3U
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Площадь сервис-центра
+http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",К1 верхняя станция
+http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",К1 нижняя станция
+https://cam.bobrovylog.ru/live/cam72.stream/chunklist_w925005981.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Трасса № 2
+https://cam.bobrovylog.ru/live/AS69.stream/chunklist_w860920952.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Трасса № 9
+https://cam.bobrovylog.ru/live/AS32.stream/chunklist_w1259068545.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Трасса № 13
+http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Чайная юрта
+http://62.213.36.148:1935/live/besedki.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Родельбан
+http://62.213.36.148:1935/live/cam81s.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Родельбан трасса
+http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо - Предмостная 1
+https://fl-0.telecoma.tv/Glazok_1080_Krab199_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо - Предмостная 2
+https://fl-4.telecoma.tv/matrd4_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная - Матросова
+http://krkvideo1.orionnet.online/cam3126/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная 201
+https://fl-0.telecoma.tv/Glazok_1080_Sem201_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная 201 кам.1
+https://krkvideo1.orionnet.online/cam4294/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорна-Королева 1
+https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная-Королева 2
+https://fl-0.telecoma.tv/Glazok_1080_Sem257_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная-Гладкова
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_3/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная 185 (ПипСтоп)
+https://fl-4.telecoma.tv/semd185_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная-Судостроительная 
+http://krkvideo1.orionnet.online/cam4298/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова 11 (Ермак)
+https://fl-0.telecoma.tv/Glazok_1080_Matr11_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова 11 В сторону предмостной
+https://krkvideo5.orionnet.online/cam7554/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова 3
+https://fl-0.telecoma.tv/glazok_matr3_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова-Памятник
+https://fl-0.telecoma.tv/Glazok_1080_Matr_10_pamyatnik_matros/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова-60 лет Октября
+https://fl-0.telecoma.tv/Glazok_1080_Matr21_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ярыгинский проезд
+https://fl-0.telecoma.tv/Glazok_1080_YarNab23_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ярыгинский проезд-Судостроительная
+https://fl-0.telecoma.tv/Glazok_1080_Sud99_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ярыгинский проезд-Карамзина
+http://krkvideo1.orionnet.online/cam2182/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 26А" 
+https://fl-0.telecoma.tv/Glazok_sud26a_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная-Графитная 
+https://fl-4.telecoma.tv/sud25gd_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 56 - "Складская"
+https://fl-0.telecoma.tv/Glazok_sud56_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 62 - "Поликлиника"
+https://fl-4.telecoma.tv/sudd62_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 99"
+https://fl-0.telecoma.tv/Glazok_1080_Sud99_2/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 161 (в сторону Гладкова)"
+https://krkvideo1.orionnet.online/cam11947/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 161 (в сторону сквера)
+http://krkvideo1.orionnet.online/cam11946/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 175 - Полтавский
+https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцевая-Сквер "Паниковка"
+https://fl-0.telecoma.tv/Glazok_1080_Kolcevaya_10B/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Королева 8А
+https://fl-0.telecoma.tv/korol8a_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо (Платинум Арена)
+https://fl-4.telecoma.tv/ringlesn23_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Платинум Арена
+http://irkvideo1.orionnet.online/cam1482/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ключевская 85 (Тихие Зори)
+https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Сверловская 11 камера 1
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Сверловская 11 камера 2
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_2/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская 15б в сторону Матросова
+http://irkvideo1.orionnet.online/cam6634/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская (Заправка 25 часов)
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_35_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская 137
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_137//index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская - Промышленный переулок
+http://irkvideo1.orionnet.online/cam7553/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская 141 (В сторону ул. Сибирская)
+http://irkvideo1.orionnet.online/cam7552/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская (В сторону )
+https://abkvideo1.orionnet.online/cam1553/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Вавилова 1
+https://fl-0.telecoma.tv/Glazok_1080_Vavilova1_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",60 лет Октября 54 в сторону Свердлова
+http://irkvideo1.orionnet.online/cam3785/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",60 лет Октября 84 (Пересечение дорог)
+http://irkvideo1.orionnet.online/cam7212/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",60 лет Октября-Медицинский
+https://fl-0.telecoma.tv/glazok_60let26a_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Красноярский Рабочий (Цирк)
+https://fl-4.telecoma.tv/mpuzs_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Красноярский Рабочий-Навигационная
+https://fl-4.telecoma.tv/mpuzs_3/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Красноярский Рабочий-Кольцо
+https://krkvideo7.orionnet.online/cam28/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Красноярский Рабочий 185
+https://krkvideo1.orionnet.online/cam4906/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ост. Водники
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_183_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Тимошенкова
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Щорса-Павлова
+https://fl-4.telecoma.tv/pavl85d_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Щорса-Пионерской правды
+https://fl-0.telecoma.tv/Glazok_1080_Shorsa_78_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Щорса-Добролюбова
+http://irkvideo1.orionnet.online/cam6505/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Пионерской правды - Павлова
+https://fl-4.telecoma.tv/pion2d_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Кутузова-Добролюбова
+http://irkvideo1.orionnet.online/cam6494/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Кутузова-Котовского
+http://irkvideo1.orionnet.online/cam6498/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Апрельская-Волжская
+http://irkvideo1.orionnet.online/cam6500/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Апрельская 1 (В сторону ул. Мичурина)
+http://irkvideo1.orionnet.online/cam6499/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Вавилова ТЮЗ
+https://fl-4.telecoma.tv/vavil54d_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий 75 (В сторону ул. Корнетова)
+http://irkvideo1.orionnet.online/cam8315/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий 75 (В сторону ул. Западная)
+http://irkvideo1.orionnet.online/cam8314/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий-Затонская
+http://irkvideo1.orionnet.online/cam7450/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий-Вузовский 1
+https://fl-4.telecoma.tv/krab118d_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий-Вузовский 2
+https://fl-4.telecoma.tv/krab118d_2/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Водники - Затонская
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_187_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Тимошенкова - Монтажников
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_131_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Красноярский Рабочий 45-В сторону Мичурина
+http://irkvideo1.orionnet.online/cam7996/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Красноярский рабочий-Чайковского
+http://irkvideo1.orionnet.online/cam4905/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Чайковского-Юности
+http://irkvideo1.orionnet.online/cam4904/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",26 Бакинских Комиссаров-Фестивальная
+http://irkvideo1.orionnet.online/cam5329/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",26 Бакинских Комиссаров 26
+http://irkvideo1.orionnet.online/cam7983/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Говорова - Шевченко-Тамбовская
+http://irkvideo1.orionnet.online/cam3596/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Тараса Шевченко-Пушкина
+http://irkvideo1.orionnet.online/cam800/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Крылова - Ивана Ярыгина
+http://irkvideo1.orionnet.online/cam923/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Крылова - Некрасова
+http://irkvideo1.orionnet.online/cam801/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Крылова 79 - Сквер
+http://irkvideo1.orionnet.online/cam2939/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Мичурина - Крайняя
+http://irkvideo1.orionnet.online/cam3209/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Ленинский р-н",Мичурина 2ж (В сторону ул. Астраханская)
+http://irkvideo1.orionnet.online/cam3210/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Коммунальный мост (Левый берег)
+https://krkvideo1.orionnet.online/cam3376/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Коммунальный мост Вейнбаума (Театральная площадь)
+http://irkvideo1.orionnet.online/cam3377/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-9 января
+http://irkvideo1.orionnet.online/cam1105/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Горького
+http://irkvideo1.orionnet.online/cam1156/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Декабристов
+http://irkvideo1.orionnet.online/cam1550/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Диктатуры Пролетариата
+http://irkvideo1.orionnet.online/cam1155/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Каратанова
+http://irkvideo1.orionnet.online/cam8450/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Кирова
+http://irkvideo1.orionnet.online/cam1937/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Кирова 1
+http://irkvideo1.orionnet.online/cam2891/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Обручева
+http://irkvideo1.orionnet.online/cam3010/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Парижской Коммуны
+http://irkvideo1.orionnet.online/cam1093/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Подбельского
+http://irkvideo1.orionnet.online/cam2892/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Профсоюзов
+http://irkvideo1.orionnet.online/cam1961/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Робеспьера
+http://irkvideo1.orionnet.online/cam1542/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира 7а в сторону 9 Января
+http://irkvideo1.orionnet.online/cam8449/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Гагарина-Старая Падунская трасса
+http://irkvideo1.orionnet.online/cam2309/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мира-Южная
+http://irkvideo1.orionnet.online/cam3042/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Республики-Горького
+http://irkvideo1.orionnet.online/cam1517/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-9 Января
+http://irkvideo1.orionnet.online/cam8290/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Вейнбаума
+http://irkvideo1.orionnet.online/cam1469/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Горького
+http://irkvideo1.orionnet.online/cam2646/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Декабристов
+http://irkvideo1.orionnet.online/cam2648/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Дзержинского
+http://irkvideo1.orionnet.online/cam8631/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Диктатуры Пролетариата
+http://irkvideo1.orionnet.online/cam3667/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Кирова (1)
+http://irkvideo1.orionnet.online/cam3668/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Кирова (2)
+http://irkvideo1.orionnet.online/cam7767/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Обороны
+http://irkvideo1.orionnet.online/cam8630/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Парижской Коммуны
+http://irkvideo1.orionnet.online/cam2439/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Победы
+http://irkvideo1.orionnet.online/cam7502/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Профсоюзов
+http://irkvideo1.orionnet.online/cam2647/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Робеспьера
+http://irkvideo1.orionnet.online/cam1515/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Каратанова
+https://fl-0.telecoma.tv/Glazok_1080_Lenina_24_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Советская
+http://irkvideo1.orionnet.online/cam2532/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Тараса Шевченко
+http://irkvideo1.orionnet.online/cam925/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Южная
+http://irkvideo1.orionnet.online/cam2530/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина 28 (В сторону ул. Парижской Коммуны)
+http://irkvideo1.orionnet.online/cam8289/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина 92 (в сторону Диктатуры Пролетариата)
+http://irkvideo1.orionnet.online/cam7768/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Маршала Жукова
+http://irkvideo1.orionnet.online/cam805/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Космонавтов
+http://irkvideo1.orionnet.online/cam2447/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Сурикова-Ленина (1)
+http://irkvideo1.orionnet.online/cam8308/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Сурикова-Ленина (2)
+http://irkvideo1.orionnet.online/cam8309/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Сурикова-Марковского
+http://irkvideo1.orionnet.online/cam3750/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Сурикова 53 (В сторону ул. Коммунистическая)
+http://irkvideo1.orionnet.online/cam6412/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Брянская-Вейнбаума
+https://krkvideo1.orionnet.online/cam1080/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Брянская-Эвенкийская
+https://krkvideo1.orionnet.online/cam5346/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Брянская-Игарская
+https://krkvideo1.orionnet.online/cam24/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой - Диктатуры
+http://irkvideo1.orionnet.online/cam1541/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой - Кирова
+http://irkvideo1.orionnet.online/cam6411/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой - Перенсона
+http://irkvideo1.orionnet.online/cam1565/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой (Квант)
+https://fl-0.telecoma.tv/Glazok_1080_Lebedevoi_91_2/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой (КГПУ)
+https://fl-0.telecoma.tv/Glazok_1080_Lebedevoi_91_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Парижской коммуны-Дубровинского
+http://irkvideo1.orionnet.online/cam1549/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Парижской Коммуны-Конституции СССР
+http://irkvideo1.orionnet.online/cam6503/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Парижской Коммуны-Ленина
+http://irkvideo1.orionnet.online/cam2439/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского-Диктатуры пролет
+http://irkvideo1.orionnet.online/cam6410/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского-Карла Маркса-Каратанова
+http://irkvideo1.orionnet.online/cam3584/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского 106 ЗАГС
+http://irkvideo1.orionnet.online/cam7799/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского-Сурикова
+http://irkvideo1.orionnet.online/cam1984/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского 54а (В сторону Карла Маркса)
+https://krkvideo5.orionnet.online/cam3752/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского 54а (В сторону Парижской коммуны)
+https://krkvideo5.orionnet.online/cam3753/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского-Парижской коммуны (Речной вокзал)
+https://krkvideo5.orionnet.online/cam1549/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского-Перенсона
+http://irkvideo1.orionnet.online/cam1938/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-9 Января
+http://irkvideo1.orionnet.online/cam1983/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-Вейнбаума
+http://irkvideo1.orionnet.online/cam3273/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-Перенсона
+http://irkvideo1.orionnet.online/cam8142/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса 127-(В сторону Дубровинского)
+http://irkvideo5.orionnet.online/cam8143/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса 62 (Маркса-Сурикова)
+https://krkvideo2.orionnet.online/cam3274/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-Киренского
+http://irkvideo1.orionnet.online/cam5234/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-П.Коммуны (Ионесси)
+http://irkvideo1.orionnet.online/cam1163/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-П.Коммуны (Центр СПИД)
+http://irkvideo1.orionnet.online/cam1164/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-Сурикова
+https://krkvideo2.orionnet.online/cam3274/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса-Каратанова
+https://fl-0.telecoma.tv/Glazok_1080_Marksa_19_1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса (БКЗ)
+https://fl-0.telecoma.tv/Glazok_1080_Marksa_19_2/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная - Березина
+http://irkvideo1.orionnet.online/cam5235/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная - Караульная (1)
+http://irkvideo1.orionnet.online/cam13934/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная - Караульная (2)
+http://irkvideo1.orionnet.online/cam13933/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная - Мартынова
+http://irkvideo1.orionnet.online/cam1560/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная - Мужества
+http://irkvideo1.orionnet.online/cam1559/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная 99 - (в сторону ул. Мартынова)
+http://irkvideo1.orionnet.online/cam8147/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Линейная 99 - (в сторону ул. Мужества)
+http://irkvideo1.orionnet.online/cam8146/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Абаканская - Тимирязева
+http://irkvideo1.orionnet.online/cam1481/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Абытаевская - Шахтеров - Алексеева
+http://irkvideo1.orionnet.online/cam2988/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Абытаевская 4а
+http://irkvideo1.orionnet.online/cam8278/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Караульная 82 (В сторону ул. 9 Мая)
+http://irkvideo1.orionnet.online/cam3994/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Караульная 82 (В сторону ул. Линейная)
+http://irkvideo1.orionnet.online/cam3993/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мартынова 22 (В сторону ул. Линейная)
+http://irkvideo1.orionnet.online/cam13747/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мартынова 22 (В сторону ул. Чернышевского)
+http://irkvideo1.orionnet.online/cam13746/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мужества 16 (В сторону Линейной)
+http://irkvideo1.orionnet.online/cam13243/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мужества 16 (В сторону Чернышевского)
+http://irkvideo1.orionnet.online/cam13242/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Мужества 21 (В сторону ул. Шахтеров)
+http://irkvideo1.orionnet.online/cam6631/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Чернышевского - Мужества
+http://irkvideo1.orionnet.online/cam2184/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Чернышевского 71 - (В сторону ул. Мартынова)
+http://irkvideo1.orionnet.online/cam8166/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Чернышевского 71 - (В сторону ул. Мужества)
+http://irkvideo1.orionnet.online/cam8165/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н" Копылова
+http://irkvideo1.orionnet.online/cam1334/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Копылова
+http://irkvideo1.orionnet.online/cam1327/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Копылова-Боготольский
+http://irkvideo1.orionnet.online/cam8318/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Копылова-Ладо Кецховели
+http://irkvideo1.orionnet.online/cam6590/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Копылова 42 (В сторону ул. Пушкина)
+http://irkvideo1.orionnet.online/cam8319/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Копылова-Робеспьера
+http://irkvideo1.orionnet.online/cam1397/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса 132-дорога
+http://irkvideo1.orionnet.online/cam1120/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса-Киренского
+http://irkvideo1.orionnet.online/cam5234/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса-Красная площадь-Робеспьера 
+http://irkvideo1.orionnet.online/cam5871/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса-Горького
+http://irkvideo1.orionnet.online/cam1106/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса-Декабристов
+http://irkvideo1.orionnet.online/cam1479/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Карла Маркса-Профсоюзов
+http://irkvideo1.orionnet.online/cam2136/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Профсоюзов-Братьев Абалаковых-Красная площадь
+http://irkvideo1.orionnet.online/cam3666/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Республики-Декабристов
+http://irkvideo1.orionnet.online/cam1518/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Республики-Железнодорожников
+http://irkvideo1.orionnet.online/cam3640/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Республики-Робеспьера
+http://irkvideo1.orionnet.online/cam2183/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников-Красной Гвардии
+http://irkvideo1.orionnet.online/cam7211/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников-Северная - Северо-Енисейская
+http://irkvideo1.orionnet.online/cam7210/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников 14а (В сторону ул. Заводская)
+http://irkvideo1.orionnet.online/cam12229/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников 14а (В сторону ул. Республики)
+http://irkvideo1.orionnet.online/cam12230/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников 22д (В сторону ул. Обороны)
+http://irkvideo1.orionnet.online/cam5345/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников 32 (В сторону ул. Красной гвардии)
+http://irkvideo1.orionnet.online/cam7209/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина-Индустриальная
+http://irkvideo1.orionnet.online/cam3991/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина-Камская
+http://irkvideo1.orionnet.online/cam5256/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина-Лизы Чайкиной
+http://irkvideo1.orionnet.online/cam3992/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина-Маерчака (Кольцо)
+http://irkvideo1.orionnet.online/cam2209/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 2в (Калинина-Маерчака-Брянская)
+http://irkvideo1.orionnet.online/cam4835/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 70в (В сторону ул. Геодезическая)
+http://irkvideo1.orionnet.online/cam7194/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 70в (В сторону ул. Камская)
+http://irkvideo1.orionnet.online/cam7190/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 74 - В сторону автобусной остановки
+http://irkvideo1.orionnet.online/cam7547/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 74 - В сторону железнодорожного моста
+http://irkvideo1.orionnet.online/cam7547/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Калинина 8 (В сторону Лизы Чайкиной)
+http://irkvideo1.orionnet.online/cam13865/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Бограда-Декабристов
+http://irkvideo1.orionnet.online/cam1971/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Бограда-Робеспьера
+http://irkvideo1.orionnet.online/cam12108/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Дубровинского-Декабристов
+http://irkvideo1.orionnet.online/cam522/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Маерчака - Заводская
+http://irkvideo1.orionnet.online/cam7449/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Маерчака - Красной Гвардии
+http://irkvideo1.orionnet.online/cam7447/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Маерчака 38
+http://irkvideo1.orionnet.online/cam1431/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Маерчака 42 (В сторону проспекта Свободный)
+http://irkvideo1.orionnet.online/cam7769/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Маерчака 42 (В сторону ул. Калинина)
+http://irkvideo1.orionnet.online/cam7771/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Озерная 2-ая - Брянская
+http://irkvideo1.orionnet.online/cam3749/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Озерная 2-я - Северо-Енисейская
+http://irkvideo1.orionnet.online/cam7770/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Северная (Железнодорожников)
+http://irkvideo1.orionnet.online/cam1167/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Северная (Космос)
+http://irkvideo1.orionnet.online/cam1166/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Северный, Парк - 1
+http://irkvideo1.orionnet.online/cam1553/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Северный, Парк - 2
+http://irkvideo1.orionnet.online/cam1554/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Свободный - Красномосковская
+http://irkvideo1.orionnet.online/cam1561/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Свободный - Омская
+http://irkvideo1.orionnet.online/cam5872/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Щетинкина-Кирова
+http://irkvideo1.orionnet.online/cam798/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Щетинкина-Крылова - Дружбы народов
+http://irkvideo1.orionnet.online/cam802/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Щетинкина-Тельмана
+http://irkvideo1.orionnet.online/cam1043/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Щетинкина-Чертыгашева
+http://irkvideo1.orionnet.online/cam926/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Новосибирская 42 (в сторону Куйбышева)
+http://irkvideo1.orionnet.online/cam11950/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Новосибирская 42 (в сторону Ладо Кецховели)
+http://irkvideo1.orionnet.online/cam11951/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Норильская - Калинина
+http://irkvideo1.orionnet.online/cam5189/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Норильская 1А (В сторону ул. Калинина, д. 191)
+http://irkvideo1.orionnet.online/cam5190/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Николаевский мост, улица Дачная
+https://krkvideo15.orionnet.online/cam1166/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Серова-Пролетарская
+http://irkvideo1.orionnet.online/cam7084/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Калинина 80а (В сторону ул. Геодезическая)
+http://irkvideo1.orionnet.online/cam7044/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Калинина 80а (В сторону ул. Киргизская)
+http://irkvideo1.orionnet.online/cam7446/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Волочаевская 11а (в сторону Копылова)
+http://irkvideo1.orionnet.online/cam8812/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Волочаевская 11а (в сторону Николаевского моста)
+http://irkvideo1.orionnet.online/cam8813/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная-Крупской
+http://irkvideo1.orionnet.online/cam1464/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная-Крупской (В сторону ул. Тотмина)
+http://irkvideo1.orionnet.online/cam5875/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная-Хабаровская 1-ая
+http://irkvideo1.orionnet.online/cam1543/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная (ГорДК)
+http://irkvideo1.orionnet.online/cam3189/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная 11-(в сторону Крупской)
+http://irkvideo1.orionnet.online/cam8206/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная 4а-В сторону Гусарова
+http://irkvideo1.orionnet.online/cam7563/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Высотная 4а-В сторону Крупской
+http://irkvideo1.orionnet.online/cam7562/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Крупской - 40 лет Победы - Падунская трасса
+http://irkvideo1.orionnet.online/cam2476/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Крупской - Курчатова
+http://irkvideo1.orionnet.online/cam8424/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Крупской - Рябикова
+http://irkvideo1.orionnet.online/cam2445/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Курчатова - Рябикова
+http://irkvideo1.orionnet.online/cam14876/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Курчатова - Свободный - Луначарского
+http://irkvideo1.orionnet.online/cam3125/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Курчатова 15б (На ул.Лесопарковая в сторону ул.Забобонова)
+http://irkvideo1.orionnet.online/cam7468/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Курчатова 15б (На ул.Лесопарковая в сторону ул.Можайского)
+http://irkvideo1.orionnet.online/cam7467/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Лесопарковая - Садовая
+http://irkvideo1.orionnet.online/cam6630/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Лесопарковая - Сады
+http://irkvideo1.orionnet.online/cam1157/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Вильского - Лесопарковая
+http://irkvideo1.orionnet.online/cam3041/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Вильского 34 (в сторону ул. Е.Стасовой)
+http://irkvideo1.orionnet.online/cam14357/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Вильского 34 (в сторону ул. Садовая)
+http://irkvideo1.orionnet.online/cam14356/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Копылова-1905 Года
+http://irkvideo1.orionnet.online/cam6589/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Обручева - Депутатская
+http://irkvideo1.orionnet.online/cam2539/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Обручева 26 (1)
+http://irkvideo1.orionnet.online/cam14770/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Обручева 26 (2)
+http://irkvideo1.orionnet.online/cam14769/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Огородная 2-я 25 (В сторону ул. Крутая 2-я)
+http://irkvideo1.orionnet.online/cam8287/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Огородная 2-я 25 (В сторону ул. Юбилейная)
+http://irkvideo1.orionnet.online/cam8286/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Огородная 2-я 26
+http://irkvideo1.orionnet.online/cam13241/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Свободный - Годенко
+http://irkvideo1.orionnet.online/cam22/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Свободный - Лесопарковая
+http://irkvideo1.orionnet.online/cam3124/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Свободный - Телевизорная
+http://irkvideo1.orionnet.online/cam1552/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Тотмина - Попова
+http://irkvideo1.orionnet.online/cam2434/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Тотмина - Юшкова
+http://irkvideo1.orionnet.online/cam1551/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Тотмина 21а (В сторону ул. Попова)
+http://irkvideo1.orionnet.online/cam3679/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Октябрьский р-н",Тотмина 21а (В сторону ул. Юшкова)
+http://irkvideo1.orionnet.online/cam3680/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Городская елка-1
+http://irkvideo1.orionnet.online/cam12760/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Городская елка-2
+http://irkvideo1.orionnet.online/cam12761/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Городская елка-3
+http://irkvideo1.orionnet.online/cam12762/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Городская елка-4
+http://irkvideo1.orionnet.online/cam15112/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Городская елка-5
+http://irkvideo1.orionnet.online/cam15113/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н" Октябрьский мост
+http://irkvideo1.orionnet.online/cam417/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н" Октябрьский мост - 2
+http://irkvideo1.orionnet.online/cam418/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Космонавтов-Энгельса
+http://irkvideo1.orionnet.online/cam2528/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Победы 24 (В сторону Ленина)
+http://irkvideo1.orionnet.online/cam8066/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Белинского (В сторону Партизана Железняка)
+http://irkvideo1.orionnet.online/cam1885/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Белинского (В сторону Дубровинского)
+http://irkvideo1.orionnet.online/cam1938/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная-Аэровокзальная
+http://irkvideo1.orionnet.online/cam13235/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная-Березина
+http://irkvideo1.orionnet.online/cam3430/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная-Весны-Аэровокзальная
+http://irkvideo1.orionnet.online/cam1457/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлётная-Октябрьская
+http://irkvideo1.orionnet.online/cam2343/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная 2 (В сторону ул. Октябрьская)
+http://irkvideo1.orionnet.online/cam3429/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная 24 (в сторону Шахтеров)
+http://irkvideo1.orionnet.online/cam13236/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная 30 (В сторону Батурина)
+http://irkvideo1.orionnet.online/cam7984/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Взлетная 30 (В сторону Шахтеров)
+http://irkvideo1.orionnet.online/cam7985/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка-Кристалл
+http://irkvideo1.orionnet.online/cam2807/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка-Ньютон, Июнь
+http://irkvideo1.orionnet.online/cam7079/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка-Октябрьская (1)
+http://irkvideo1.orionnet.online/cam2806/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка-Октябрьская (2)
+http://irkvideo1.orionnet.online/cam6670/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 12-1 (Аэровокзальная)
+http://irkvideo1.orionnet.online/cam2483/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 12-2
+http://irkvideo1.orionnet.online/cam2437/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 16а (В сторону ул. Аэровокзальная)
+http://irkvideo1.orionnet.online/cam7775/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 16а (В сторону ул. Никитина)
+http://irkvideo1.orionnet.online/cam7773/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 24б-1
+http://irkvideo1.orionnet.online/cam3039/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 24б-2 (В сторону Аэровокзальной)
+http://irkvideo1.orionnet.online/cam3040/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 2г (Медицинский Университет)
+http://irkvideo1.orionnet.online/cam3399/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 32
+http://irkvideo1.orionnet.online/cam23/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Партизана Железняка 48д (В сторону ул. Авиаторов)
+http://irkvideo1.orionnet.online/cam7080/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Аэровокзальная 3 (в сторону Авто Вокзала)
+http://irkvideo1.orionnet.online/cam7621/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Аэровокзальная 3 (в сторону ПЖ)
+http://irkvideo1.orionnet.online/cam7622/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Шахтеров-9 мая-Караульная
+http://irkvideo1.orionnet.online/cam2987/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Шахтеров 38 (В сторону ул. Молокова)
+http://irkvideo1.orionnet.online/cam6592/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Шахтёров-Молокова-Взлётная
+http://irkvideo1.orionnet.online/cam129/indeх.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Комсомольская-Гагарина
+http://irkvideo1.orionnet.online/cam5063/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Комсомольская-Кирова
+http://irkvideo1.orionnet.online/cam7791/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Комсомольская-Курчатова
+http://irkvideo1.orionnet.online/cam14766/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Комсомольская-Подбельского-Янгеля
+http://irkvideo1.orionnet.online/cam2894/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Янгеля-Комсомольская
+http://irkvideo1.orionnet.online/cam2893/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Ястынская-Комсомольский
+http://irkvideo1.orionnet.online/cam2158/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Ястынская-Воронова-Космонавтов
+http://irkvideo1.orionnet.online/cam1970/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Ястынская 19а-Остановка "11-ый мкр."
+http://irkvideo1.orionnet.online/cam4293/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Ястынская 6 (В сторону пр. Комсомольского)
+http://irkvideo1.orionnet.online/cam7136/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Ястынская 6 (В сторону ул. Воронова)
+http://irkvideo1.orionnet.online/cam7137/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Краснодарская 22а (В сторону ул. Армейская)
+http://irkvideo1.orionnet.online/cam5873/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Краснодарская 22а (В сторону ул. П. Железняка)
+http://irkvideo1.orionnet.online/cam5874/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Краснодарская 40/2 (в сторону пр. Металлургов)
+http://irkvideo1.orionnet.online/cam13304/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Краснодарская 40/2 (в сторону ул. Армейская)
+http://irkvideo1.orionnet.online/cam13303/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки - Шумяцкого
+http://irkvideo1.orionnet.online/cam6494/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки 7 (В сторону ул. Гайдашовка)
+http://irkvideo1.orionnet.online/cam15106/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки 7 (В сторону ул. Шумяцкого)
+http://irkvideo1.orionnet.online/cam15107/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки 7 (В сторону ул. Ястынская)
+http://irkvideo1.orionnet.online/cam15104/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки-Шумяцкого
+http://irkvideo1.orionnet.online/cam14295/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Мате Залки-Комсомольский
+http://irkvideo1.orionnet.online/cam523/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Шумяцкого 2 (В сторону Сибирского Городка)
+http://irkvideo1.orionnet.online/cam4296/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов
+http://irkvideo1.orionnet.online/cam1622/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов - Быковского
+http://irkvideo1.orionnet.online/cam5347/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов - Краснодарская
+http://irkvideo1.orionnet.online/cam3572/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов - Краснодарская (Панорама)
+http://irkvideo1.orionnet.online/cam2160/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов - Крупской - Комсомольская
+http://irkvideo1.orionnet.online/cam2888/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов - Тельмана
+http://irkvideo1.orionnet.online/cam2484/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов (3 Августа, 26)
+http://irkvideo1.orionnet.online/cam2116/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов 9а (В сторону ул. Терешковой)
+http://irkvideo1.orionnet.online/cam5349/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Гагарина - Металлургов
+http://irkvideo1.orionnet.online/cam14767/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Тельмана - Ферганская
+http://irkvideo1.orionnet.online/cam4981/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Устиновича - Терешковой
+http://irkvideo1.orionnet.online/cam4980/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Воронова - Рокоссовского
+http://irkvideo1.orionnet.online/cam3681/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Воронова 12в (В сторону ул. Рокоссовского)
+http://irkvideo1.orionnet.online/cam7133/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Воронова 16ж (В сторону ул. Краснодарская)
+http://irkvideo1.orionnet.online/cam7131/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Воронова 20 (В сторону ул. Краснодарской)
+http://irkvideo1.orionnet.online/cam3682/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 19-2
+http://irkvideo1.orionnet.online/cam1471/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 19-1
+http://irkvideo1.orionnet.online/cam1470/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 2
+http://irkvideo1.orionnet.online/cam1486/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 2 (На зенит)
+http://irkvideo1.orionnet.online/cam1487/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 2 (Октябрьская)
+http://irkvideo1.orionnet.online/cam1488/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 3
+http://irkvideo1.orionnet.online/cam1506/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 3-2
+http://irkvideo1.orionnet.online/cam1507/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 7-1
+http://irkvideo1.orionnet.online/cam1474/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",78 Добровольческой бригады 7-2
+http://irkvideo1.orionnet.online/cam1475/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - 78 Добровольческой Бригады
+http://irkvideo1.orionnet.online/cam289/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Авиаторов
+http://irkvideo1.orionnet.online/cam70/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 мая - Водопьянова
+http://irkvideo1.orionnet.online/cam1/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 мая 59 - Водопьянова
+http://irkvideo1.orionnet.online/cam7206/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Комсомольский (1)
+http://irkvideo1.orionnet.online/cam16/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Комсомольский (2)
+http://irkvideo1.orionnet.online/cam6635/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Урванцева (2)
+http://irkvideo1.orionnet.online/cam2793/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Шахтеров
+http://irkvideo1.orionnet.online/cam290/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая - Шумяцкого
+http://irkvideo1.orionnet.online/cam128/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая 38а
+http://irkvideo1.orionnet.online/cam1440/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 мая 59 (В сторону ул. Алексеева)
+http://irkvideo1.orionnet.online/cam7205/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая 69 (В сторону ул. 9 мая)
+http://irkvideo1.orionnet.online/cam6588/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",9 Мая 69 (В сторону ул. Водопьянова)
+http://irkvideo1.orionnet.online/cam6587/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Бадалык
+http://irkvideo1.orionnet.online/cam1014/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Бадалык (2)
+http://irkvideo1.orionnet.online/cam2604/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молодежный - Ерофеевская
+http://irkvideo1.orionnet.online/cam12241/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молодежный 33 (В сторону пр. 60 лет образования СССР)
+http://irkvideo1.orionnet.online/cam12240/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 23 (В сторону ул. Молокова)
+http://irkvideo1.orionnet.online/cam6416/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 23 (В сторону ул. Октябрьская)
+http://irkvideo1.orionnet.online/cam6415/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 41 (В сторону ул. Алексеева)
+http://irkvideo1.orionnet.online/cam6490/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 41 (В сторону ул. Молокова)
+http://irkvideo1.orionnet.online/cam6489/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 45 (В сторону Северного шоссе)
+http://irkvideo1.orionnet.online/cam3226/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 45 (В сторону ул. 9 мая)
+http://irkvideo1.orionnet.online/cam3225/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Авиаторов 62 (В сторону ул. Алексеева)
+http://irkvideo1.orionnet.online/cam6690/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Алексеева - 78 Добровольческой Бригады
+http://irkvideo1.orionnet.online/cam1456/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Алексеева - Авиаторов
+http://irkvideo1.orionnet.online/cam277/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Алексеева - Батурина
+http://irkvideo1.orionnet.online/cam1914/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Алексеева - Водопьянова
+http://irkvideo1.orionnet.online/cam68/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Алексеева 89 (В сторону Авиаторов)
+http://irkvideo1.orionnet.online/cam4908/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Батурина - Весны
+http://irkvideo1.orionnet.online/cam3996/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Армейская - Воронова
+http://irkvideo1.orionnet.online/cam2198/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова - 78 Д.Б. - Авиаторов
+http://irkvideo1.orionnet.online/cam72/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова - Авиаторов
+http://irkvideo1.orionnet.online/cam524/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова - Батурина
+http://irkvideo1.orionnet.online/cam73/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова 19
+http://irkvideo1.orionnet.online/cam1936/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова 40
+http://irkvideo1.orionnet.online/cam1476/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Дудинская 2а - 1
+http://irkvideo1.orionnet.online/cam971/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Дудинская 2а - 2
+http://irkvideo1.orionnet.online/cam972/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Некрасова - Кирова
+http://irkvideo1.orionnet.online/cam804/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Некрасова-Пушкина
+http://irkvideo1.orionnet.online/cam797/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Некрасова-Советская
+http://irkvideo1.orionnet.online/cam796/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Некрасова-Тельмана
+http://irkvideo1.orionnet.online/cam803/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Некрасова-Чертыгашева
+http://irkvideo1.orionnet.online/cam1042/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Славы - 40 лет Победы
+http://irkvideo1.orionnet.online/cam7779/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Славы 1 (В сторону проспекта 60 лет Образования СССР)
+http://irkvideo1.orionnet.online/cam7780/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",40 лет Победы - Солнечный
+http://irkvideo1.orionnet.online/cam7995/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР - Гриболевская
+http://irkvideo1.orionnet.online/cam2064/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР - Ерофеевская
+http://irkvideo1.orionnet.online/cam2090/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР - Микуцкого
+http://irkvideo1.orionnet.online/cam2089/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР - Славы
+http://irkvideo1.orionnet.online/cam2110/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР - Солнечный
+http://irkvideo1.orionnet.online/cam2061/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР 26
+http://irkvideo1.orionnet.online/cam2109/index.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",60 лет образования СССР 61
+http://irkvideo1.orionnet.online/cam2142/index.m3u8
