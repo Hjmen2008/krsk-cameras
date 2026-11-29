@@ -25,7 +25,7 @@ jobs:
           python-version: "3.11"
 
       - name: Сборка плейлиста
-        run: python full_gen2_v17.py
+        run: python full_gen.py
 
       - name: Закоммитить, если что-то изменилось
         run: |
