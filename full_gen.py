@@ -4,19 +4,18 @@
 # Итог: krasnoyarsk_full_live.m3u (районы -> Другое -> Новые камеры -> Временно отключённые)
 #       + отчёт dead_streams.txt
 # ПОРЯДОК КАНАЛОВ СЛЕДУЕТ ЗА ПОРЯДКОМ reference.m3u
-# v17: БЕЗ угадываний. Камера попадает в район только по точной записи
+# v16: БЕЗ угадываний. Камера попадает в район только по точной записи
 #      справочника (ссылка или название); несправочные — в «Новые камеры».
-#      Отключённые камеры уходят в группу «Временно отключённые» в конце
-#      плейлиста; оживут — сами вернутся на свои места на следующем прогоне.
 #      Отчёт об отключённых: dead_streams.txt.
-#      v17 пригоден и для GitHub Actions: без интерактивного ввода.
+# v17: отключённые камеры (из справочника) уходят в группу «Временно отключённые»
+#      в конце плейлиста; оживут — при следующем прогоне сами вернутся на свои места.
+#      Баннер версии печатается при запуске.
 
 import json, os, re, sys, time, ssl, html as html_mod
 import urllib.request, urllib.error
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-SCRIPT_VERSION = "v17"
 DIR = os.path.dirname(os.path.abspath(__file__))
 REF_CANDIDATES = ["reference.m3u", "krasnoyarsk_all.m3u", "krasnoyarsk_all исходник.txt"]
 OUTPUT = os.path.join(DIR, "krasnoyarsk_full_live.m3u")
@@ -32,9 +31,9 @@ ORION_HEADERS = {"User-Agent": UA, "Accept": "application/json", "Referer": "htt
 
 GROUP_OTHER = "Web Kr-sk,Другое"
 GROUP_NEW = "Новые камеры"
-GROUP_DEAD = "Временно отключённые"
 DISTRICTS = ["Свердловский р-н", "Кировский р-н", "Ленинский р-н",
              "Центральный р-н", "Железнодорожный р-н", "Октябрьский р-н", "Советский р-н"]
+GROUP_DEAD = "Временно отключённые"
 GROUP_ORDER = ["Web Kr-sk," + d for d in DISTRICTS] + [GROUP_OTHER, GROUP_NEW, GROUP_DEAD]
 
 
@@ -372,7 +371,7 @@ def group_rank(g):
 
 def main():
     print("=" * 50)
-    print("Красноярск: единый сборщик плейлиста — {}".format(SCRIPT_VERSION))
+    print("Красноярск: единый сборщик плейлиста — v17")
     print("=" * 50)
     print("Чтение reference.m3u...")
     ref, static, ref_titles, ref_order = parse_ref()
@@ -490,18 +489,21 @@ def main():
         living = list(uniq)
 
     print()
-    print("Живых: {} | отключённых: {} (перенесены в группу «{}»)".format(
-        len(living), len(dead), GROUP_DEAD))
+    print("Живых: {} | отключённых: {} (перенесены в группу „Временно отключённые“)".format(
+        len(living), len(dead)))
 
-    # Раскладка: живые — по справочнику, отключённые — в группу «Временно отключённые»
+    # Раскладка по группам — порядок = порядок референса, отключённые стоят НА СВОИХ местах
     dead_ids = {id(e) for e in dead}
     groups = {}
     for e in uniq:
-        if id(e) in dead_ids and not e.get("matched"):
-            # мёртвая камера, которой нет в справочнике, — в плейлист не добавляем
-            continue
-        g = GROUP_DEAD if id(e) in dead_ids else e["group"]
-        groups.setdefault(g, []).append((e["name"], e["url"]))
+        if id(e) in dead_ids:
+            if not e.get("matched"):
+                # мёртвая камера, которой нет в справочнике, — в плейлист не добавляем
+                continue
+            # отключённая из справочника — в группу «Временно отключённые»
+            groups.setdefault(GROUP_DEAD, []).append((e["name"], e["url"]))
+        else:
+            groups.setdefault(e["group"], []).append((e["name"], e["url"]))
 
     lines = ["#EXTM3U"]
     total = 0
@@ -514,7 +516,7 @@ def main():
         f.write("\n".join(lines) + "\n")
 
     if dead:
-        rep = ["# Отключённые камеры (перенесены в группу «Временно отключённые», без замен)"]
+        rep = ["# Отключённые камеры (сейчас в группе «Временно отключённые»; оживут — вернутся на свои места)"]
         for e in sorted(dead, key=lambda x: (x["group"], x["_rank"], x["name"])):
             rep.append("{} | {} | причина: {} | {}".format(e["group"], e["name"], e["reason"], e["url"]))
         with open(DEAD_REPORT, "w", encoding="utf-8") as f:
@@ -526,14 +528,13 @@ def main():
     for g in sorted(groups, key=group_rank):
         print("  {:<30}{}".format(g, len(groups[g])))
     if dead:
-        print("Отчёт об отключённых (без замен, на местах): {}".format(os.path.basename(DEAD_REPORT)))
+        print("Отчёт об отключённых (оживут — вернутся на места): {}".format(os.path.basename(DEAD_REPORT)))
     if exp_str:
         print("Токены Ориона живы примерно до: {}".format(exp_str))
     print("=" * 50)
     try:
-        if sys.stdin.isatty():
-            input("Нажми Enter, чтобы закрыть окно...")
-    except (EOFError, AttributeError):
+        input("Нажми Enter, чтобы закрыть окно...")
+    except EOFError:
         pass
 
 

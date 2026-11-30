@@ -1,1 +1,0 @@
-# krsk-cameras
