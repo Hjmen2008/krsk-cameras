@@ -9,6 +9,8 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Web Kr-sk,Советский р-н | Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/kosm_17_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 1 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
+Новые камеры | Борьбы | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Mechnikova_10_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Воронова 14и (В сторону ул. Краснодарской) | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam7135/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..KY8DJk5KOJ_VElCx.ZiWDDoMNH41OG8nB0aFTLYaviopTGnlpUxJ3qYg7lKu4cqwtm349mS9XMZS11WKcXTxXzgveT7alVyFMjJoPYguh1UQvU6ZcemS1C-4ktmow_6nnSy2vespohMxR8ERwGpQm4VQ7AvkDdobEftW0bEj2s-mJDvlnMbjgOdTwAeZfkt3FF2kNfrkdvrSchDof6p400jjR2CMCmIft49KRC8uesDKl5JLzGMckL4JDUs_ZZlkJwnvo2TxExz4HtYD5knrQJXHUKEYjnGTYa93U5mIDjCr-9CC_KEEOZh3IrA-YDpKMQ-lC8hgto2brQGNgOP_Id8XFA8xBSMjNZ_Ahso218U9fBWTKuOka54Soyenk5Q1GCbP1rsnPuenOvUnhWHh9cO7FZg.rS2kVCxpoU56HMKyQfrWLQ
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
@@ -20,11 +22,14 @@ Web Kr-sk,Советский р-н | Гайдашовка | причина: не
 Новые камеры | Копылова 17 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova17/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
 Новые камеры | Красноярский рабочий 197 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Ладо Кецховели 31 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/lado31_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Новосибирская-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-6/tracks-v1/mono.m3u8
 Новые камеры | Парковка справа от дома 4 | причина: нет ответа | https://fl-1.telecoma.tv/yar_nab_11_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Стасовой 50 (в сторону Лесопарковой) | причина: нет ответа | https://fluserver.orionnet.online/cam8670/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..UU0CR_xgTXCdS5nn.QXvTtP03Zjdb6QuxU6oFMkWzF9TUeo11tvUSQyJLdcUc7fCIdV4_ZXWo0zb4J9IzqTVrFfI00cP8igweUTnX_IBUXOcN1EVJhMLO-MJQg84Fzr_wRUhvdGsAvUAX3LgC4I4ZnwIGsiMmbtzQ46yRd0flpLYLlIjtPIW-vAyiwoIIbqCSOJAx9Z3u2kJehd2OoxycauCU0WDvi5E2PjqoixWPV6Mc6O6qBDisXAGuglk4tpE3eYSbuAvVb_-vLc2VbzviNKTQqcWwyGBi7H_OGc8nbhy-eQB-ALlK8Le2CXJc4BHs-N4Zux6fw5ChOGuALOJIgZz4aFeWVl1yRA5VjF6GiSvNDgZRXCBZCuBwQkK_l6UFQOQYExi9EM4FIkzopkzNV0V4kQ.1swOUBM2qoZvnCvrr1Wc3A
+Новые камеры | Стасовой 50 (в сторону стадиона) | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam8671/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..0wCanifLVcX5PTEU.HfhuZY1HL4gXGCVbA1u44K-fzuytllwzDTVxmELuYTFLewAkAc7WlKiofSgLP3SMg5_Mvs8fvMe8pneuz2ecG4eJjVC_Imq2g5kPgVV9moarCJm1GnqYpy1dYNiU8nRBeR1oFJguq7yhBeojYA5Rr8Z8OWvWwxhRgQOFdzUkHA5wgkuNzhLNjqpfpjdkNOWbkDsHyDcJ4fAwNVPIdaYor0F7QMSRmF47NQHxWOJXsarYN5QXSha2jOVh4wFBcBWHLExMptDJm0spyGHtZMjqhWPMrVlMGn8gpkQV4dTq2Fi0U93LWqBoOI0PHhYybhDT4m8GzJrdCr3lm9uMqSHZWjKIe4o5XPv_49QIbCO2j8KaVe2TtEpjp-NLd4ob9T8Yxv6BsnITHQ.lMj5HR2HuAOPSnU4YQkh3Q
+Новые камеры | Тельмана в сторону Ульяновского пр-кта | причина: нет ответа | https://fl-5.telecoma.tv/telman_43_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
+Новые камеры | Ястынская - Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/jastin_18_3/tracks-v1/index.fmp4.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
