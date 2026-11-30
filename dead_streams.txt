@@ -6,8 +6,10 @@ Web Kr-sk,Свердловский р-н | Королева 8А | причина
 Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
+Новые камеры | 78 Добровольческой бригады — Молокова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_78_dobrovol_11_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 1 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
+Новые камеры | Гусарова-Тотмина | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-36/tracks-v1/mono.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
