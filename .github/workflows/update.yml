@@ -2,8 +2,8 @@ name: Обновление плейлиста
 
 on:
   schedule:
-    - cron: "0 * * * *"   # каждый час, в :00 по Красноярску (UTC+7)
-  workflow_dispatch:          # кнопка "Run workflow" для ручного прогона
+    - cron: "37 * * * *"   # каждый час на 37-й минуте (время GitHub — UTC)
+  workflow_dispatch:        # кнопка "Run workflow" для ручного прогона
 
 permissions:
   contents: write
@@ -38,3 +38,4 @@ jobs:
             git commit -m "авто-обновление $(date -u +'%d.%m.%Y %H:%M') UTC"
             git push
           fi
+
