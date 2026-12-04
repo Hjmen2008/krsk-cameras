@@ -1,6 +1,5 @@
 # Отключённые камеры (сейчас в группе «Временно отключённые»; оживут — вернутся на свои места)
 Web Kr-sk,Ленинский р-н | Шевченко | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-33/tracks-v1/mono.m3u8
-Web Kr-sk,Октябрьский р-н | Высотная 11-(в сторону Крупской) | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam8206/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..WD89zgVS1WdqKoTR.GOThQul9gVWRJ38UAcUecs1wRXBCAUZqWHliN9FZnpMllb-Z19STPFWrYLlDUvR9qUn22s1Wy7zh1C3VQiIJnwOcbD55rlpMdZFx8bpsDr6Eh3g6INKnouH6AuXuUoj0tcQpboWqYF_PWik13EBIqGvAN3ffLGdlbE77gv14nI8UPgS3y_x7u_As9igmgFw__H3MSfnylD9GL0mkFYN4h-RWQZshPnMpTJBWrVVJnDJvjRg6cuaLuPdkMsi0W2OqL-rYTOF57iCkss-AlOGOswQjRcMdzslO9bpnhKFv8g26MLdhCULl4bn2x3RPnRhqurcNSx_U0v9CLPFmql7-01608dDhcfNXzLwh8Y-9vkZknVeD1kwyQoe6NwshlTkuit-CvmoEBw.TziNRfesw3ys95mjNIT34A
 Web Kr-sk,Свердловский р-н | Чайная юрта | причина: нет ответа | http://62.213.36.148:1935/live/besedki.stream/chunklist.m3u8
 Web Kr-sk,Свердловский р-н | Семафорна-Королева 1 | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Судостроительная 175 - Полтавский | причина: нет ответа | https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
@@ -8,8 +7,6 @@ Web Kr-sk,Свердловский р-н | Королева 8А | причина
 Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
-Web Kr-sk,Советский р-н | Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/kosm_17_2/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Центральный р-н | Карла Маркса-Перенсона | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam8142/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..th-2GNACMxBeWRxs.zf-xBWEBafw78n-0ASXlcMlzRLxK5XgIrz9Iv956s0_ry_naM3lfYH031R2_zmRa_CSg5sHO96glYNn2ckwrRx-H602dBZav4vSF4u_ZYW18JEeuGTS12SHo5oJfJOLnVpKoSGSkJgMIjL75g4NZq6d47JzNL0pdK7MZcFsj9wI41i-F3WZjDztk2jBjGpyID1Xw_ZM7lq7uwrDJ2Nx1MZ-3bbHYtxQumwEeyD47KFze6v0HrqlwailoEcni2QuM0uMoalvg3itKpQ23OI2ZXfCv27eT1RSRX6TI5RmnuvYEvfHGd-YVYeK2ALg_akZ9glVOENZY27BmLHtp4ZLxlKJZ_JiUGTruuvgifM9cyA2VI7INzAz-IGxJ22krC-88OXfnWQHUHg.qLqep33JWNEdni2HBMZRnQ
 Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
@@ -27,5 +24,6 @@ Web Kr-sk,Центральный р-н | Карла Маркса-Перенсо�
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Стасовой 50 (в сторону стадиона) | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam8671/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..Xi1FqUDy6kIEZuTB.ffarvFDvsobuNGFGROY-eoZ_aSoJbENzTfm31zeCsRGB0NjzC8dIoWKhjVJpeGX3j-_rX3uHQ7pIIwoL631ofnHz-Zz8yJCL7V2w6terCuTdpDPTkDcxNOL1wmihCDP-62iXMAgIQYus_McCeVG-3ZR3ZdwMyC-Y-ZRfyk2S6PGTvL81D9zwBLB6M3g4nG1vNb2W5-Y68VnmYxW2OezPaoC2K0svqJjPy6-2tkeZ3-Sm7JtDm3hRDIH72x28-Klr89kfpqR4ZK2MomWv-eGza3d2hWa5K0EMvgCmW3WOQiTolTwWnoDzzIyp4ems1NWN9prDpMc_sof1G-vjUOdoF8grOP51YJUmcYRhr6-SCvzCteOtix-JyntSkLPp5tbe_gFemQdyBQ.E6cD8oHZA1mBem9ytx_13A
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
