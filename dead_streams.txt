@@ -7,7 +7,6 @@ Web Kr-sk,Свердловский р-н | Королева 8А | причина
 Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
-Web Kr-sk,Советский р-н | Некрасова-Пушкина | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam797/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ.._xQS544pMDCwQzWL.jiP6QVIaEFZ3Taa979EaJreYgXwJCqGgqy5L8ucuxHuR73reMCPY3gnO0ONZgaSTFBziDrSg1o6vNCQD4rbNLWswP1GdKYZI2IoW_snB_lAGXnKROr9j56x4WqsfWOeqpAhHZJSQ8hx4l6auCLs51_pD414t5bB2qNtIpnY49Qet-uhEVT_8FCsL-3mNtcYg81oQY0ZRT_0NLXScoEM0shRhAcYwTfgJJMXCVj_2ji_9lJHqv4GoZ436Pb5Da5ZCMEyGZmkMh3NJkwhACp5FCP-PouS0zcXbE6odbPX_R8hYGn_H7nbeBAS_OLKuqSdovw4FH-lz3GuHEAljLoYHVXkoYTGjiifttMhZh-nEQ64qfW2lkLTGcdYMl3MzZ74pFM06Bo1H.scHvxgHmNi8z41ahU74aoQ
 Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
