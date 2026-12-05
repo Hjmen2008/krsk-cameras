@@ -11,7 +11,6 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
-Новые камеры | К Маркса-Вейнбаума | причина: нет ответа | https://flussonic.multi-net.ru/marksa-veinbauma/tracks-v1/mono.m3u8
 Новые камеры | Камера 1 | причина: нет ответа | https://fl-3.telecoma.tv/skkpsmoj12_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Камера 2 | причина: нет ответа | https://fl-2.telecoma.tv/skkpsmoj12_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
@@ -26,5 +25,4 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
-Новые камеры | Янгеля - Парковая | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam7428/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..9zUapmvelTwMyNJ9.uRUnwrh4HbunZKoH2piBWe9EUrVgaHy9Qnd5LjJdKb0ZtOjLKxl-DHAx0MjBnrRB3EgXDlFFSZ8ikqXovMeDBdD-3D0NUFaxV_TYlU2dLCdzeSgrDNhSvrQ-hL-WN-o-QLsURo9H5W_EtalVWojFt5V59PHX0wZqpcx3ND128hcMrL_3y0_go6SGkpwAn2Dm5pubBqI0i8fOZ0h0gK7mSXZbEYwMqPUz_e35H78tVZP_VBQpuEqxpJ0z67RShewxx0f-yd5hg7Z1rRx1ES9aa864Z7nyG5pvQx-6lK06YN7uRO5VjZxz49ro-JOdFQ0teuVf-9wfmsZlYWYyi3fPyxLg4qHF1qPINDyK75L1nTQUEt3umXbBjmR7g9mNXoEgb9wlHrZu1A.FVKHsdGNPOjrDbKYZXp4Pw
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
