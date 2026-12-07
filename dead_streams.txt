@@ -1,17 +1,13 @@
 # Отключённые камеры (сейчас в группе «Временно отключённые»; оживут — вернутся на свои места)
 Web Kr-sk,Ленинский р-н | Шевченко | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-33/tracks-v1/mono.m3u8
-Web Kr-sk,Свердловский р-н | Площадь сервис-центра | причина: нет ответа | http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
 Web Kr-sk,Свердловский р-н | К1 верхняя станция | причина: нет ответа | http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
-Web Kr-sk,Свердловский р-н | К1 нижняя станция | причина: нет ответа | https://cam.bobrovylog.ru/live/cam72.stream/chunklist_w925005981.m3u8
 Web Kr-sk,Свердловский р-н | Трасса № 2 | причина: нет ответа | https://cam.bobrovylog.ru/live/AS69.stream/chunklist_w860920952.m3u8
 Web Kr-sk,Свердловский р-н | Трасса № 9 | причина: нет ответа | https://cam.bobrovylog.ru/live/AS32.stream/chunklist_w1259068545.m3u8
-Web Kr-sk,Свердловский р-н | Трасса № 13 | причина: нет ответа | http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
 Web Kr-sk,Свердловский р-н | Чайная юрта | причина: нет ответа | http://62.213.36.148:1935/live/besedki.stream/chunklist.m3u8
-Web Kr-sk,Свердловский р-н | Родельбан | причина: нет ответа | http://62.213.36.148:1935/live/cam81s.stream/playlist.m3u8
-Web Kr-sk,Свердловский р-н | Родельбан трасса | причина: нет ответа | http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
 Web Kr-sk,Свердловский р-н | Семафорна-Королева 1 | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Судостроительная 175 - Полтавский | причина: нет ответа | https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Королева 8А | причина: нет ответа | https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
 Web Kr-sk,Советский р-н | Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/kosm_17_2/tracks-v1/index.fmp4.m3u8
@@ -37,7 +33,5 @@ Web Kr-sk,Советский р-н | Гайдашовка | причина: не
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Северное Шоссе | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-40/tracks-v1/mono.m3u8
-Новые камеры | Северное Шоссе 2 | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-41/tracks-v1/mono.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
