@@ -22,11 +22,14 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
 Новые камеры | Красноярский рабочий 197 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Куйбышева 97г камера 1 | причина: нет ответа | https://fl-4.telecoma.tv/kyi97gd_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Мичурина - Волгоградская | причина: нет ответа | https://fl-5.telecoma.tv/glazok_mich14_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Мичурина - Корнетова | причина: нет ответа | https://fl-5.telecoma.tv/glazok_mich14_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Мужества-Шахтеров | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
 Новые камеры | Новосибирская-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-6/tracks-v1/mono.m3u8
 Новые камеры | Парковка справа от дома 4 | причина: нет ответа | https://fl-1.telecoma.tv/yar_nab_11_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Чайковского 7 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-5/tracks-v1/mono.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
