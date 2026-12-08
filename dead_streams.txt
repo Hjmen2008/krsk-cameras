@@ -1,4 +1,5 @@
 # Отключённые камеры (сейчас в группе «Временно отключённые»; оживут — вернутся на свои места)
+Web Kr-sk,Ленинский р-н | Шевченко | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-33/tracks-v1/mono.m3u8
 Web Kr-sk,Свердловский р-н | К1 верхняя станция | причина: нет ответа | http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
 Web Kr-sk,Свердловский р-н | Трасса № 2 | причина: нет ответа | https://cam.bobrovylog.ru/live/AS69.stream/chunklist_w860920952.m3u8
 Web Kr-sk,Свердловский р-н | Трасса № 9 | причина: нет ответа | https://cam.bobrovylog.ru/live/AS32.stream/chunklist_w1259068545.m3u8
