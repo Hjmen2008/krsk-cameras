@@ -15,7 +15,7 @@ Web Kr-sk,Свердловский р-н | Судостроительная 62 -
 Web Kr-sk,Свердловский р-н | Судостроительная 175 - Полтавский | причина: нет ответа | https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Королева 8А | причина: нет ответа | https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Кольцо (Платинум Арена) | причина: нет ответа | https://fl-4.telecoma.tv/ringlesn23_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Свердловская 137 | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_137/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Красноярский Рабочий (Цирк) | причина: нет ответа | https://fl-4.telecoma.tv/mpuzs_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
@@ -29,7 +29,6 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Камера 1 | причина: нет ответа | https://fl-3.telecoma.tv/skkpsmoj12_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Камера 2 | причина: нет ответа | https://fl-2.telecoma.tv/skkpsmoj12_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Ключевская 95 | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch95_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Кольцо Калинина - Маерчака - Брянская | причина: нет ответа | https://fl-4.telecoma.tv/kalin1gd_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова 17 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova17/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
