@@ -37,6 +37,7 @@ Web Kr-sk,Центральный р-н | Шахтеров | причина: не
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Перекресток Вавилова-Якорный | причина: нет ответа | https://fl-5.telecoma.tv/yak17a_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
+Новые камеры | Полигонная-Гайдашовка | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-26/tracks-v1/mono.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Тельмана в сторону Комарова | причина: нет ответа | https://fl-5.telecoma.tv/telman_43_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Тельмана в сторону Ульяновского пр-кта | причина: нет ответа | https://fl-5.telecoma.tv/telman_43_1/tracks-v1/index.fmp4.m3u8
