@@ -1,19 +1,345 @@
 #EXTM3U
-#EXTINF:-1 group-title="Временно отключённые",Площадь сервис-центра
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Площадь сервис-центра
 http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",К1 нижняя станция
+https://cam.bobrovylog.ru/live/cam72.stream/chunklist_w925005981.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Трасса № 13
+http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Родельбан
+http://62.213.36.148:1935/live/cam81s.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Родельбан трасса
+http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо - Предмостная 1
+https://fl-0.telecoma.tv/Glazok_1080_Krab199_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо - Предмостная 2
+https://fl-4.telecoma.tv/matrd4_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная 201
+https://fl-0.telecoma.tv/Glazok_1080_Sem201_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная-Королева 2
+https://fl-0.telecoma.tv/Glazok_1080_Sem257_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная-Гладкова
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_3/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Семафорная 185 (ПипСтоп)
+https://fl-4.telecoma.tv/semd185_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова 11 (Ермак)
+https://fl-0.telecoma.tv/Glazok_1080_Matr11_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова 3
+https://fl-4.telecoma.tv/glazok_matr3_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Матросова-60 лет Октября
+https://fl-0.telecoma.tv/Glazok_1080_Matr21_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ярыгинский проезд-Судостроительная
+https://fl-0.telecoma.tv/Glazok_1080_Sud99_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная-Графитная
+https://fl-4.telecoma.tv/sud25gd_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 56 - "Складская"
+https://fl-0.telecoma.tv/Glazok_sud56_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 62 - "Поликлиника"
+https://fl-4.telecoma.tv/sudd62_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Судостроительная 99"
+https://fl-0.telecoma.tv/Glazok_1080_Sud99_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Кольцо (Платинум Арена)
+https://fl-4.telecoma.tv/ringlesn23_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ключевская 85 (Тихие Зори)
+https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Сверловская 11 камера 1
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Сверловская 11 камера 2
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_11_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская (Заправка 25 часов)
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_35_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Свердловская 137
+https://fl-0.telecoma.tv/Glazok_1080_Sverdlovskaya_137/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Вавилова 1
+https://fl-0.telecoma.tv/Glazok_1080_Vavilova1_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",60 лет Октября-Медицинский
+https://fl-0.telecoma.tv/glazok_60let26a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Красноярский Рабочий (Цирк)
+https://fl-4.telecoma.tv/mpuzs_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Ост. Водники
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_183_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Свердловский р-н",Тимошенкова 131_1
+https://flussonic.multi-net.ru/Remont-dorog-14/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Щорса-Павлова
+https://fl-4.telecoma.tv/pavl85d_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Щорса-Пионерской правды
+https://fl-0.telecoma.tv/Glazok_1080_Shorsa_78_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Пионерской правды - Павлова
+https://fl-4.telecoma.tv/pion2d_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Вавилова ТЮЗ
+https://fl-4.telecoma.tv/vavil54d_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий-Вузовский 1
+https://fl-4.telecoma.tv/krab118d_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Красноярский Рабочий-Вузовский 2
+https://fl-4.telecoma.tv/krab118d_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Водники - Затонская
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_187_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Кировский р-н",Тимошенкова - Монтажников
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_131_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ленина-Каратанова
+https://fl-0.telecoma.tv/Glazok_1080_Lenina_24_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой (Квант)
+https://fl-0.telecoma.tv/Glazok_1080_Lebedevoi_91_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Ады Лебедевой (КГПУ)
+https://fl-0.telecoma.tv/Glazok_1080_Lebedevoi_91_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Карла Маркса (БКЗ)
+https://fl-0.telecoma.tv/Glazok_1080_Marksa_19_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Кирова
+https://fl-0.telecoma.tv/Glazok_1080_Marksa_133_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Шахтеров - Алексеева
+https://fl-0.telecoma.tv/glazok_shaht_40_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Центральный р-н",Дубровинского 106
+https://fl-0.telecoma.tv/glazok_dubr106_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Железнодорожников
+https://fl-0.telecoma.tv/Glazok_1080_Jelez_26a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Железнодорожный р-н",Бограда
+https://fl-0.telecoma.tv/Glazok_1080_Bograda_87_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",ост. Краснодарская (пр. Металлургов)
+https://fl-0.telecoma.tv/Glazok_1080_Metallyrgov_55_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Перекресток Металлургов - Сергея Лазо
+https://fl-2.telecoma.tv/Metall_51_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Металлургов 51 в сторону Зеленой рощи
+https://fl-1.telecoma.tv/Metall_51_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Web Kr-sk,Советский р-н",Молокова
+https://fl-0.telecoma.tv/Glazok_molokova_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Копылова – Партизанская
+https://fl-0.telecoma.tv/Glazok_1080_Kirenskogo67_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Кольцо Тотмина
+https://fl-0.telecoma.tv/Glazok_1080_Totmina_35a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Авиаторов — Молокова
+https://fl-0.telecoma.tv/Glazok_1080_Aviatorov_39_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Свободный - Борьбы
+https://fl-0.telecoma.tv/Glazok_1080_Svobod_12_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Борьбы
+https://fl-0.telecoma.tv/Glazok_1080_Mechnikova_10_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Красной Армии - Копылова
+https://fl-0.telecoma.tv/Glazok_1080_Kras_Armii_121_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Ладо Кецховели — Толстого
+https://fl-0.telecoma.tv/Glazok_1080_Lado_77_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Партизана Железняка — Аэровокзальная
+https://fl-0.telecoma.tv/Glazok_1080_PG_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Авиагородок в центр
+https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Авиагородок в рощу
+https://fl-0.telecoma.tv/Glazok_1080_PG_50_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Партизана Железняка — Октябрьская
+https://fl-0.telecoma.tv/Glazok_1080_Sov_Adm_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Октябрьская — Взлетная
+https://fl-0.telecoma.tv/Glazok_1080_Sov_Adm_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Брянская от Перенсона камера 1
+https://fl-0.telecoma.tv/glazok_bryan37_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Партизана Железняка 44г в сторону рощи
+https://fl-2.telecoma.tv/ilan_pg_44_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет образования СССР — низ
+https://fl-0.telecoma.tv/Glazok_1080_60_let_obr_SSSR_52_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет образования СССР — верх
+https://fl-0.telecoma.tv/Glazok_1080_Petrushina_1_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",78 Добровольческой бригады — Молокова
+https://fl-0.telecoma.tv/Glazok_1080_78_dobrovol_11_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Дубровинского - Декабристов
+https://fl-0.telecoma.tv/Glazok_1080_Dekabristov_4_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Калинина 75/4 камера 2
+https://fl-0.telecoma.tv/Glazok_1080_Kalinina_75/4_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Калинина 75/4 камера 1
+https://fl-0.telecoma.tv/Glazok_1080_Kalinina_75/4_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Мартынова - Линейная
+https://fl-0.telecoma.tv/Glazok_1080_Lineinaya_90_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Енисейский тракт
+https://fl-0.telecoma.tv/Glazok_1080_Mikyckogo_3_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Киренского - Чкалова
+https://fl-0.telecoma.tv/Glazok_1080_Kirenckogo_56_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Бограда - Декабристов
+https://fl-0.telecoma.tv/Glazok_1080_Bograda_87_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Калинина 41
+https://fl-0.telecoma.tv/Glazok_kalinina41b_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Красной Армии - Ладо Кецховели
+https://fl-4.telecoma.tv/Glazok_1080_Kras_Armii_121_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Камера
+https://fl-1.telecoma.tv/orbita_V218_243/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Калинина 177 камера 1
+https://fl-0.telecoma.tv/Glazok_kalinina179_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Калинина 177 камера 2
+https://fl-0.telecoma.tv/Glazok_kalinina179_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Зыково Клубная 5 пешеходный переход
+https://fl-0.telecoma.tv/sikovo_3/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Перекресток Краснодарская - Воронова - Армейская
+https://fl-0.telecoma.tv/Glazok_1080_Krasnodarskaya_35/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Свердловская - Медицинский
+https://fl-4.telecoma.tv/medicd3_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Ладо Кецховели 71 Камера 1
+https://fl-3.telecoma.tv/lado71_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Ладо Кецховели 71 Камера 2
+https://fl-2.telecoma.tv/lado71_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Забобонова 8 камера 1
+https://fl-4.telecoma.tv/glazok_zabob8_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Кольцо Мясокомбината
+https://fl-0.telecoma.tv/glazok_kalin167_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Забобонова 8 камера 2
+https://fl-4.telecoma.tv/glazok_zabob8_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Павлова - Добролюбова
+https://fl-4.telecoma.tv/pavl38d_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Куйбышева 97г камера 2
+https://fl-4.telecoma.tv/kyi97gd_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Кольцо Калинина - Маерчака - Брянская
+https://fl-4.telecoma.tv/kalin1gd_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Молокова-Водопьянова
+https://fl-0.telecoma.tv/Glazok_molokova_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Партизана Железняка 50 в сторону центра
+https://fl-1.telecoma.tv/Part_jelez50_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Партизана Железняка 50 в сторону рощи
+https://fl-0.telecoma.tv/Part_jelez50_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Молокова-Батурина
+https://fl-1.telecoma.tv/Molok15_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Брянская от Перенсона камера 2
+https://fl-0.telecoma.tv/glazok_bryan37_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Перекресток Светлова-Молодёжный
+https://fl-4.telecoma.tv/molodej_19_40/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Взлетная в сторону Шахтеров
+https://fl-4.telecoma.tv/vzlet_10_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Взлетная в сторону Октябрьской
+https://fl-4.telecoma.tv/vzlet_10_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Копылова 1а
+https://fl-0.telecoma.tv/glazok_kopilova1a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Водопьянова - Алексеева
+https://fl-0.telecoma.tv/vodop_22_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Чернышевского в сторону Дмитрия Мартынова
+https://fl-1.telecoma.tv/chern_81_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Караульная - Чернышевского
+https://fl-1.telecoma.tv/chern_81_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет октября 34 камера 2
+https://fl-4.telecoma.tv/glazok_60let34_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет октября 34 камера 1
+https://fl-4.telecoma.tv/glazok_60let34_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Любы Шевцовой - Дмитрия Мартынова - 4-я Дальневосточная
+https://fl-3.telecoma.tv/shewc_80_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Дмитрия Мартынова - Чернышевского
+https://fl-3.telecoma.tv/martin_19_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Дмитрия Мартынова в сторону Чернышевского
+https://fl-3.telecoma.tv/shewc_80_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Новосибирская 33 камера 1
+https://fl-4.telecoma.tv/glazok_novosib_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Новосибирская 33 камера 2
+https://fl-4.telecoma.tv/glazok_novosib_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Октябрьская 8а камера 1
+https://fl-3.telecoma.tv/okt_8a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Октябрьская 8а камера 2
+https://fl-3.telecoma.tv/okt_8a_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Шахтеров - Молокова
+https://fl-4.telecoma.tv/glazok_shaht_40_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",9 Мая 7 камера 1
+https://fl-3.telecoma.tv/9maya_7-1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",9 Мая 7 камера 2
+https://fl-3.telecoma.tv/9maya_7-2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Кольцо Брянская - 2-ая брянская
+https://fl-0.telecoma.tv/glazok_maer66_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Брянская в сторону Котельникова
+https://fl-0.telecoma.tv/glazok_maer66_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Ключевская 95
+https://fl-0.telecoma.tv/glazok_kluch95_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Тельмана 1а камера 1
+https://fl-3.telecoma.tv/telman_1a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Тельмана 1а камера 2
+https://fl-3.telecoma.tv/telman_1a_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Лесников 25а камера 1
+https://fl-5.telecoma.tv/glazok_lesnik25a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Лесников 25а камера 2
+https://fl-5.telecoma.tv/glazok_lesnik25a_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Мичурина - Волгоградская
+https://fl-5.telecoma.tv/glazok_mich14_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Мичурина - Корнетова
+https://fl-5.telecoma.tv/glazok_mich14_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Новые камеры",Памятник бойцам спецподразделений "Боевая тройка"
+https://flussonic.multi-net.ru/kommun-26g-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",К Маркса-Вейнбаума
+https://flussonic.multi-net.ru/marksa-veinbauma/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Мужества-Шахтеров
+https://flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Чайковского 10
+https://flussonic.multi-net.ru/Remont-dorog-4/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Чайковского 7
+https://flussonic.multi-net.ru/Remont-dorog-5/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Юности 10_1
+https://flussonic.multi-net.ru/Remont-dorog-7/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Юности 10_2
+https://flussonic.multi-net.ru/Remont-dorog-8/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Новосибирская-Ладо Кецховели
+https://flussonic.multi-net.ru/dorogi-6/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Копыловский мост
+https://flussonic.multi-net.ru/dorogi-8/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",26 Бакинских 5а
+https://flussonic.multi-net.ru/dorogi-27/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Красноярский рабочий-Сибирский пер.
+https://flussonic.multi-net.ru/dorogi-19/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Мичурина-Щорса
+https://flussonic.multi-net.ru/dorogi-23/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",ул. Крайняя 2
+https://flussonic.multi-net.ru/Remont-dorog-23/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Паравозная 5
+https://flussonic.multi-net.ru/Remont-dorog-26/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",9 мая-Комсомольский
+https://flussonic.multi-net.ru/dorogi-1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",9 мая-Урванцева
+https://flussonic.multi-net.ru/dorogi-11/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Комсомольский-Ястынская
+https://flussonic.multi-net.ru/dorogi-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Полигонная-Гайдашовка
+https://flussonic.multi-net.ru/dorogi-26/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Алексеева-Водопьянова
+https://flussonic.multi-net.ru/dorogi-3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Комсомольский-Мате Залки
+https://flussonic.multi-net.ru/dorogi-4/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Северное Шоссе
+https://flussonic.multi-net.ru/dorogi-40/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Северное Шоссе 2
+https://flussonic.multi-net.ru/dorogi-41/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Караульная 46
+https://flussonic.multi-net.ru/dorogi-42/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Караульная 48
+https://flussonic.multi-net.ru/dorogi-43/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Алексеева-Авиаторов
+https://flussonic.multi-net.ru/dorogi-5/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",9 мая-Водопьянова
+https://flussonic.multi-net.ru/remont-dorog-37/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Гусарова-Тотмина
+https://flussonic.multi-net.ru/dorogi-36/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Высотная 2
+https://flussonic.multi-net.ru/dorogi-37/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет СССР
+https://flussonic.multi-net.ru/dorogi-46/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет СССР - 2
+https://flussonic.multi-net.ru/dorogi-47/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",60 лет СССР - 3
+https://flussonic.multi-net.ru/dorogi-51/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Крас.Раб - Затонская
+https://flussonic.multi-net.ru/dorogi-35/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Вавилова 52
+https://flussonic.multi-net.ru/Remont-dorog-1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Новые камеры",Вавилова 23_2
+https://flussonic.multi-net.ru/Remont-dorog-32/tracks-v1/mono.m3u8
 #EXTINF:-1 group-title="Временно отключённые",К1 верхняя станция
 http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
-#EXTINF:-1 group-title="Временно отключённые",К1 нижняя станция
-https://cam.bobrovylog.ru/live/cam72.stream/chunklist_w925005981.m3u8
 #EXTINF:-1 group-title="Временно отключённые",Трасса № 2
 https://cam.bobrovylog.ru/live/AS69.stream/chunklist_w860920952.m3u8
 #EXTINF:-1 group-title="Временно отключённые",Трасса № 9
 https://cam.bobrovylog.ru/live/AS32.stream/chunklist_w1259068545.m3u8
-#EXTINF:-1 group-title="Временно отключённые",Трасса № 13
-http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
 #EXTINF:-1 group-title="Временно отключённые",Чайная юрта
 http://62.213.36.148:1935/live/besedki.stream/chunklist.m3u8
-#EXTINF:-1 group-title="Временно отключённые",Родельбан
-http://62.213.36.148:1935/live/cam81s.stream/playlist.m3u8
-#EXTINF:-1 group-title="Временно отключённые",Родельбан трасса
-http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Семафорна-Королева 1
+https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Судостроительная 175 - Полтавский
+https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Королева 8А
+https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Тимошенкова
+https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Шахтеров
+https://fl-5.telecoma.tv/shaht_2a_3/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",9 Мая - 78 Добровольческой бригады
+https://fl-5.telecoma.tv/aviat_68_3/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Металлургов - Николаева
+https://fl-5.telecoma.tv/metal_6_1/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Гайдашовка
+https://fl-5.telecoma.tv/kosm_17_2/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Тимошенкова 77
+https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Временно отключённые",Шевченко
+https://flussonic.multi-net.ru/dorogi-33/tracks-v1/mono.m3u8
