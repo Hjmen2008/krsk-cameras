@@ -9,7 +9,7 @@ Web Kr-sk,Свердловский р-н | Судостроительная 175 
 Web Kr-sk,Свердловский р-н | Королева 8А | причина: нет ответа | https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
-Web Kr-sk,Центральный р-н | Ады Лебедевой - Кирова | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam6411/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..wXAqSk4aroFL7udd.ZD8XXBhJi6tvxNlnBC04KxsUnHFYZogX-Ugh9-zf9BAtxVTFxZ-9mekvOSYPRDxp1bVVfRR7SWLQk-h7nPmPQXFpj8L06rLH52WM_sRWzvWJjDKXStONIjlsSDFuuZqYF6OeJ8zb648uIB0W_m_4O7koRQrCxcDYlpJbGMDGdBk8zEE1sKpG27SAvlK1vpWtGVhwWiaCV81LY1LJDy2F1XJQbowY6eW3crf03xY2mFhQahHGSeMSFTflrGqfvE6bcxoW2ZoBx67EpWikwnPK29caXAA-TmiqEfHEhwHBXqvkUhqJS4Y-mGDxIuSi1cKfUpzZNLD0EtQWs8wdyJsoraEVli7uN2Nby_f4BVpfKtQ8aCrY-enQqpUBjqpYVgyZTmuF_F9krno.-akYbhX5MH3pEPTtqpDxDQ
+Новые камеры | Брянская в сторону Котельникова | причина: нет ответа | https://fl-0.telecoma.tv/glazok_maer66_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Брянская от Перенсона камера 1 | причина: нет ответа | https://fl-0.telecoma.tv/glazok_bryan37_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Брянская от Перенсона камера 2 | причина: нет ответа | https://fl-0.telecoma.tv/glazok_bryan37_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
@@ -19,6 +19,8 @@ Web Kr-sk,Центральный р-н | Ады Лебедевой - Киров�
 Новые камеры | Камера 2 | причина: нет ответа | https://fl-2.telecoma.tv/skkpsmoj12_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Кольцо 9 Мая-Караульная-Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/podz_3b_15/tracks-v1/index.fmp4.m3u8
+Новые камеры | Кольцо Брянская - 2-ая брянская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_maer66_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Кольцо Калинина - Маерчака - Брянская | причина: нет ответа | https://fl-4.telecoma.tv/kalin1gd_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова 17 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova17/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
 Новые камеры | Красноярский рабочий 197 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_1/tracks-v1/index.fmp4.m3u8
