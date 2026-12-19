@@ -18,6 +18,8 @@ Web Kr-sk,Советский р-н | Металлургов - Николаева
 Web Kr-sk,Центральный р-н | Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/shaht_2a_3/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 1 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
+Новые камеры | Авиагородок в рощу | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_2/tracks-v1/index.fmp4.m3u8
+Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
