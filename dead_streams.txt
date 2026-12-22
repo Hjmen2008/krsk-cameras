@@ -114,7 +114,6 @@ Web Kr-sk,Центральный р-н | Шахтеров - Алексеева |
 Новые камеры | Копылова – Партизанская | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Kirenskogo67_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Космонавтов в сторону Гайдашовки | причина: нет ответа | https://fl-5.telecoma.tv/9_may5_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Космонавтов в сторону Мате Залки | причина: нет ответа | https://fl-5.telecoma.tv/kosm_17_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Крас.Раб - Затонская | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-35/tracks-v1/mono.m3u8
 Новые камеры | Красной Армии - Копылова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Kras_Armii_121_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красной Армии - Ладо Кецховели | причина: нет ответа | https://fl-4.telecoma.tv/Glazok_1080_Kras_Armii_121_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
