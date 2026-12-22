@@ -11,11 +11,10 @@ Web Kr-sk,Свердловский р-н | Родельбан трасса | п�
 Web Kr-sk,Свердловский р-н | Семафорна-Королева 1 | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Судостроительная 175 - Полтавский | причина: нет ответа | https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Королева 8А | причина: нет ответа | https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
-Новые камеры | 9 Мая 7 камера 1 | причина: нет ответа | https://fl-3.telecoma.tv/9maya_7-1/tracks-v1/index.fmp4.m3u8
-Новые камеры | 9 Мая 7 камера 2 | причина: нет ответа | https://fl-3.telecoma.tv/9maya_7-2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Авиагородок в рощу | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Гусарова-Тотмина | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-36/tracks-v1/mono.m3u8
@@ -33,6 +32,7 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Мичурина-Щорса | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-23/tracks-v1/mono.m3u8
 Новые камеры | Мужества-Шахтеров | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
 Новые камеры | Парковка справа от дома 4 | причина: нет ответа | https://fl-1.telecoma.tv/yar_nab_11_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Партизана Железняка 44г в сторону рощи | причина: нет ответа | https://fl-2.telecoma.tv/ilan_pg_44_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
