@@ -1,9 +1,5 @@
 # Отключённые камеры (сейчас в группе «Временно отключённые»; оживут — вернутся на свои места)
-Web Kr-sk,Кировский р-н | Щорса-Павлова | причина: нет ответа | https://fl-4.telecoma.tv/pavl85d_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Кировский р-н | Пионерской правды - Павлова | причина: нет ответа | https://fl-4.telecoma.tv/pion2d_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Кировский р-н | Вавилова ТЮЗ | причина: нет ответа | https://fl-4.telecoma.tv/vavil54d_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Кировский р-н | Красноярский Рабочий-Вузовский 1 | причина: нет ответа | https://fl-4.telecoma.tv/krab118d_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Кировский р-н | Красноярский Рабочий-Вузовский 2 | причина: нет ответа | https://fl-4.telecoma.tv/krab118d_2/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Железнодорожный р-н | Северный, Парк - 2 | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam1554/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..6i6Rz7pEkgqebvtn.BwjfEj4tPqElxcySG821k7ipQ_tVKSQBZYZuPpRIlAMtpIXO9V7YU6DQ6L88JNLsbu5xrZf_FDuQAIMgr6eIaSOfhOgHuIH8RA4-__vtgw7HdfCVpObM1kvfJhM5HrCU8VsbaALQLNcanA1IVq2nzcud-yZ4gi0f99zoXVRBEjaikWN-SX4ImltmXxyujInfK-h6MjrocSA2ZI9iZoptx9MWjrRsJ8SqUq9esPi4CTIz2kKxKkj6IcJtL-KA1NCqw9-A0jxdtwmUXi3yCjElUBTNbAaNRO-aQOQQINQlMVJqDtAkbNSed_qiYKyxNFqyRrGlfKTFYQzHkqmGwdIWJ-m6xYZ7fQZVPpzeQkeOud0_zaa_mAxMdUO32qqew6Ssdag-89Bnbg.d6J_m07q1ppj1WZ0hqNc-A
 Web Kr-sk,Ленинский р-н | Шевченко | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-33/tracks-v1/mono.m3u8
 Web Kr-sk,Свердловский р-н | Площадь сервис-центра | причина: нет ответа | http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
 Web Kr-sk,Свердловский р-н | К1 верхняя станция | причина: нет ответа | http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
@@ -13,25 +9,18 @@ Web Kr-sk,Свердловский р-н | Трасса № 13 | причина:
 Web Kr-sk,Свердловский р-н | Чайная юрта | причина: нет ответа | http://62.213.36.148:1935/live/besedki.stream/chunklist.m3u8
 Web Kr-sk,Свердловский р-н | Родельбан | причина: нет ответа | http://62.213.36.148:1935/live/cam81s.stream/playlist.m3u8
 Web Kr-sk,Свердловский р-н | Родельбан трасса | причина: нет ответа | http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
-Web Kr-sk,Свердловский р-н | Кольцо - Предмостная 2 | причина: нет ответа | https://fl-4.telecoma.tv/matrd4_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Семафорна-Королева 1 | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Koroleva_1_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Семафорная 185 (ПипСтоп) | причина: нет ответа | https://fl-4.telecoma.tv/semd185_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Судостроительная-Графитная | причина: нет ответа | https://fl-4.telecoma.tv/sud25gd_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Судостроительная 62 - "Поликлиника" | причина: нет ответа | https://fl-4.telecoma.tv/sudd62_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Судостроительная 175 - Полтавский | причина: нет ответа | https://fl-0.telecoma.tv/glazok_sud175_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Королева 8А | причина: нет ответа | https://fl-0.telecoma.tv/korol8a_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Кольцо (Платинум Арена) | причина: нет ответа | https://fl-4.telecoma.tv/ringlesn23_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
-Web Kr-sk,Свердловский р-н | Красноярский Рабочий (Цирк) | причина: нет ответа | https://fl-4.telecoma.tv/mpuzs_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
 Web Kr-sk,Советский р-н | Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/kosm_17_2/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Советский р-н | Металлургов - Николаева | причина: нет ответа | https://fl-5.telecoma.tv/metal_6_1/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Центральный р-н | Ленина-Маршала Жукова | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam805/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..GKJ81Z5IuQdMLwYE.InDJA61EHC_iuPfAJFLv0swSz7UKmuRW6zwD7rVBWbFPRgS6AKT4OkzGK-HBVjBNKQkrr33s3bsgLe9DCGeoNBOfZIUFB5MN8LDhg05Xe18WI43maPglTq03DFZy3LFLBakaGH_HETB2fDD3WQ2O-g1SOUjyiNkLGZYcylOla8V7Ce0qQslc-QthLyU0RjZodthF6NQ6FlP-GCnyug5GfmrjawKpLy510ia9UELcOXz87DsDbGv6VPgWq8KyuRYcIbxMfxbq3zlWyEQCRqTydm8NjrDcdnSkCC0B4pyGsBoUXLYLqjsKYR45OhgC_QYVIB3bmj2jEuHmg8e9KWDebi5h1Ak7KS-6JafRYbIsaAcKLQQ528AdCgdCYzLSqSfMLYu8XTRP.FIWQgbfRsx7nsQ4vDtkegw
 Web Kr-sk,Центральный р-н | Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/shaht_2a_3/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 1 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
-Новые камеры | Взлетная в сторону Октябрьской | причина: нет ответа | https://fl-4.telecoma.tv/vzlet_10_2/tracks-v1/index.fmp4.m3u8
-Новые камеры | Взлетная в сторону Шахтеров | причина: нет ответа | https://fl-4.telecoma.tv/vzlet_10_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
@@ -39,7 +28,6 @@ Web Kr-sk,Центральный р-н | Шахтеров | причина: не
 Новые камеры | Камера 2 | причина: нет ответа | https://fl-2.telecoma.tv/skkpsmoj12_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Кольцо 9 Мая-Караульная-Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/podz_3b_15/tracks-v1/index.fmp4.m3u8
-Новые камеры | Кольцо Калинина - Маерчака - Брянская | причина: нет ответа | https://fl-4.telecoma.tv/kalin1gd_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова - Пушкина | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopil48_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова 17 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova17/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова 76 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova76/tracks-v1/index.fmp4.m3u8
@@ -48,19 +36,15 @@ Web Kr-sk,Центральный р-н | Шахтеров | причина: не
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
 Новые камеры | Красноярский рабочий 197 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Куйбышева 97г камера 1 | причина: нет ответа | https://fl-4.telecoma.tv/kyi97gd_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Куйбышева 97г камера 2 | причина: нет ответа | https://fl-4.telecoma.tv/kyi97gd_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Ладо Кецховели 31 камера 1 | причина: нет ответа | https://fl-5.telecoma.tv/lado31_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Ладо Кецховели 31 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/lado31_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Мужества-Шахтеров | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
-Новые камеры | Павлова - Добролюбова | причина: нет ответа | https://fl-4.telecoma.tv/pavl38d_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Парковка справа от дома 4 | причина: нет ответа | https://fl-1.telecoma.tv/yar_nab_11_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка 44г в сторону рощи | причина: нет ответа | https://fl-2.telecoma.tv/ilan_pg_44_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Перекресток Вавилова-Якорный | причина: нет ответа | https://fl-5.telecoma.tv/yak17a_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Перекресток Светлова-Молодёжный | причина: нет ответа | https://fl-4.telecoma.tv/molodej_19_40/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Свердловская - Медицинский | причина: нет ответа | https://fl-4.telecoma.tv/medicd3_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Тельмана в сторону Комарова | причина: нет ответа | https://fl-5.telecoma.tv/telman_43_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Тельмана в сторону Ульяновского пр-кта | причина: нет ответа | https://fl-5.telecoma.tv/telman_43_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
