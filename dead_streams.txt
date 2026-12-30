@@ -14,6 +14,7 @@ Web Kr-sk,Свердловский р-н | Королева 8А | причина
 Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие Зори) | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kluch85_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
+Web Kr-sk,Центральный р-н | Республики-Горького | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam1517/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..MuSG76fmTtL5eCCa.2kYHkdPTLCNe8sHwx92EeMHN5SyEsJvrdyC5j1vpQEOiPASPvj3bWNfZaGu-MEiTZjJN98Y5ovRe2o3tkz4nolQIvkJ6hQFr_2miA_RILGT0jYnVAH6FK6HGSGtf8-CTgqeLPu85NA-1Xhnf_FjYIbwb-nes5TtyDSbzd-EjkBxeF85sMWKhtMwszGTVOqZoz5oc6pao-wOF68IO9FN-xsRLsKj8ULUxSRo-INXzf2HKIkZIvXiZYbA2Q2HejTyLXa8adiv2iqVkMCZ1rY0F-l3wUoVvImwYOUScHfSesfZ-OjMEkUe8gvbFBMvJ6_Qnf7Ce3QedB0WM4OJVzYvjNFHAGsUCPGZ-5MUo3LPFM-7kNa7Epg19vGeQHiajsYq0rK6XPrQfRlM.ETCJPLWR2MRGSt8LVFPQdQ
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Авиагородок в рощу | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
@@ -24,6 +25,7 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Кольцо 9 Мая-Караульная-Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/podz_3b_15/tracks-v1/index.fmp4.m3u8
 Новые камеры | Копылова 17 | причина: нет ответа | https://fl-5.telecoma.tv/glazok_kopilova17/tracks-v1/index.fmp4.m3u8
+Новые камеры | Копылова 1а | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kopilova1a_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Красноярский рабочий - 26 бакинских | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-30/tracks-v1/mono.m3u8
 Новые камеры | Красноярский рабочий 197 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Куйбышева 97г камера 1 | причина: нет ответа | https://fl-4.telecoma.tv/kyi97gd_1/tracks-v1/index.fmp4.m3u8
