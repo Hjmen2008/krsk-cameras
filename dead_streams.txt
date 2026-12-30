@@ -19,7 +19,6 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Авиагородок в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Клубная 1 остановка | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Зыково Школьная 10 пешеходный переход | причина: нет ответа | https://fl-0.telecoma.tv/sikovo_2/tracks-v1/index.fmp4.m3u8
-Новые камеры | Зыково Школьная 13 детская площадка | причина: нет ответа | https://fl-4.telecoma.tv/sikovo_4/tracks-v1/index.fmp4.m3u8
 Новые камеры | Камера 1 | причина: нет ответа | https://fl-3.telecoma.tv/skkpsmoj12_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Камера 2 | причина: нет ответа | https://fl-2.telecoma.tv/skkpsmoj12_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Киренского - Ленинградская | причина: нет ответа | https://fl-0.telecoma.tv/glazok_kiren32_1/tracks-v1/index.fmp4.m3u8
