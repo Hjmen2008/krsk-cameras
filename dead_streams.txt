@@ -30,9 +30,9 @@ Web Kr-sk,Свердловский р-н | Тимошенкова 77 | прич�
 Новые камеры | Мичурина-Щорса | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-23/tracks-v1/mono.m3u8
 Новые камеры | Мужества-Шахтеров | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
 Новые камеры | Парковка справа от дома 4 | причина: нет ответа | https://fl-1.telecoma.tv/yar_nab_11_1/tracks-v1/index.fmp4.m3u8
-Новые камеры | Партизана Железняка 44г в сторону рощи | причина: нет ответа | https://fl-2.telecoma.tv/ilan_pg_44_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Партизана Железняка в центр | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_1/tracks-v1/index.fmp4.m3u8
 Новые камеры | Петра Подзолкова 21 | причина: нет ответа | https://fl-3.telecoma.tv/nebo_live_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | Республики — Железнодорожников | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Respubliki_49a_1/tracks-v1/index.fmp4.m3u8
+Новые камеры | Тимирязева - Ванеева | причина: токен обновлён, поток недоступен | https://fluserver.orionnet.online/cam5042/index.m3u8?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIiwia2lkIjoidjEifQ..UP0LeS-0BglbqlHZ.Xs2OjEH0TxNoQlSSqQWdyJcmXNltKOSGo-49Irq-qZFBlwvfdzwutEa3RLHIQ9yRcr3_d03q5zfq2Yhxm_cnvPPjYbrJc0kFKT6mV77-LLR0IuU33PeYGNG5EAKcVtxoGNOR2_enYGASNUxNUiKLAYSHAR3aga3_T7RRbBecm-M_Y-Rhkj2hPJDDVJvjMOroQGeiy632_dwJemIU3av_Ik3GHVIi72X4iRIoIbYT-13xVZJo6nnMfNWYmk_1cS_HwYApyTntSwxDfugKWDaFrTdtF0y1XfDYSSPXUR9LtmLPc9Ef-niDt7WPVI44TNteIJ_lao8AmHaLCKNP5-LHug5dPGeLxV8Ypfg73LoB9rqttTMab0rI2l9zllVPG9o7QVg2YgsQm_g.iUeVnGCXD7aSmLv92u_vhw
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
