@@ -15,6 +15,7 @@ Web Kr-sk,Свердловский р-н | Ключевская 85 (Тихие �
 Web Kr-sk,Свердловский р-н | Тимошенкова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_Timoshenkova_129_1/tracks-v1/index.fmp4.m3u8
 Web Kr-sk,Свердловский р-н | Тимошенкова 77 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-12/tracks-v1/mono.m3u8
 Web Kr-sk,Советский р-н | Молокова | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_molokova_2/tracks-v1/index.fmp4.m3u8
+Web Kr-sk,Центральный р-н | Шахтеров | причина: нет ответа | https://fl-5.telecoma.tv/shaht_2a_3/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 Мая 20 камера 2 | причина: нет ответа | https://fl-5.telecoma.tv/9_may20_2/tracks-v1/index.fmp4.m3u8
 Новые камеры | 9 мая-Водопьянова | причина: нет ответа | https://flussonic.multi-net.ru/remont-dorog-37/tracks-v1/mono.m3u8
 Новые камеры | Авиагородок в рощу | причина: нет ответа | https://fl-0.telecoma.tv/Glazok_1080_PG_50_2/tracks-v1/index.fmp4.m3u8
@@ -41,4 +42,6 @@ Web Kr-sk,Советский р-н | Молокова | причина: нет �
 Новые камеры | Северное Шоссе | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-40/tracks-v1/mono.m3u8
 Новые камеры | Северное Шоссе 2 | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-41/tracks-v1/mono.m3u8
 Новые камеры | Шевченко 44 | причина: нет ответа | https://flussonic.multi-net.ru/Remont-dorog-20/tracks-v1/mono.m3u8
+Новые камеры | Ястынская - Гайдашовка | причина: нет ответа | https://fl-5.telecoma.tv/jastin_18_3/tracks-v1/index.fmp4.m3u8
+Новые камеры | Ястынская в сторону Краснодарской | причина: нет ответа | https://fl-5.telecoma.tv/jastin_18_4/tracks-v1/index.fmp4.m3u8
 Новые камеры | пр. Свободный-Ладо Кецховели | причина: нет ответа | https://flussonic.multi-net.ru/dorogi-22/tracks-v1/mono.m3u8
